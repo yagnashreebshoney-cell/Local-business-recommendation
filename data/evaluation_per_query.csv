@@ -1,0 +1,81 @@
+query,system,ideal_results_in_data,P@5,NDCG@5,MRR
+Affordable cafes in Bangalore with Wi-Fi under 500,Random,8,0.004,0.003,0.032
+Affordable cafes in Bangalore with Wi-Fi under 500,Top-Rated,8,0.0,0.0,0.016
+Affordable cafes in Bangalore with Wi-Fi under 500,TF-IDF Only,8,0.8,0.774,0.5
+Affordable cafes in Bangalore with Wi-Fi under 500,LocalLens Hybrid,8,1.0,1.0,1.0
+Cheap cafe in Pune,Random,5,0.004,0.006,0.029
+Cheap cafe in Pune,Top-Rated,5,0.0,0.0,0.014
+Cheap cafe in Pune,TF-IDF Only,5,1.0,1.0,1.0
+Cheap cafe in Pune,LocalLens Hybrid,5,1.0,1.0,1.0
+Good restaurants in Mumbai with parking,Random,3,0.0,0.0,0.017
+Good restaurants in Mumbai with parking,Top-Rated,3,0.0,0.0,0.007
+Good restaurants in Mumbai with parking,TF-IDF Only,3,0.6,0.932,1.0
+Good restaurants in Mumbai with parking,LocalLens Hybrid,3,0.4,0.861,1.0
+Restaurant in Delhi with AC and card payment,Random,9,0.016,0.016,0.067
+Restaurant in Delhi with AC and card payment,Top-Rated,9,0.0,0.0,0.03
+Restaurant in Delhi with AC and card payment,TF-IDF Only,9,1.0,1.0,1.0
+Restaurant in Delhi with AC and card payment,LocalLens Hybrid,9,1.0,1.0,1.0
+Gym in Hyderabad with parking,Random,6,0.004,0.004,0.037
+Gym in Hyderabad with parking,Top-Rated,6,0.0,0.0,0.1
+Gym in Hyderabad with parking,TF-IDF Only,6,0.8,0.774,0.5
+Gym in Hyderabad with parking,LocalLens Hybrid,6,1.0,1.0,1.0
+Best rated gym in Chennai,Random,4,0.02,0.03,0.087
+Best rated gym in Chennai,Top-Rated,4,0.0,0.0,0.038
+Best rated gym in Chennai,TF-IDF Only,4,0.4,0.617,0.5
+Best rated gym in Chennai,LocalLens Hybrid,4,0.8,0.989,1.0
+Budget hotel in Jaipur,Random,3,0.0,0.001,0.011
+Budget hotel in Jaipur,Top-Rated,3,0.0,0.0,0.022
+Budget hotel in Jaipur,TF-IDF Only,3,0.2,0.686,1.0
+Budget hotel in Jaipur,LocalLens Hybrid,3,0.4,0.794,1.0
+Hotel in Kolkata with wifi and AC,Random,9,0.016,0.015,0.055
+Hotel in Kolkata with wifi and AC,Top-Rated,9,0.0,0.0,0.008
+Hotel in Kolkata with wifi and AC,TF-IDF Only,9,1.0,1.0,1.0
+Hotel in Kolkata with wifi and AC,LocalLens Hybrid,9,1.0,1.0,1.0
+Salon in Bangalore under 700,Random,9,0.004,0.004,0.042
+Salon in Bangalore under 700,Top-Rated,9,0.0,0.0,0.009
+Salon in Bangalore under 700,TF-IDF Only,9,1.0,1.0,1.0
+Salon in Bangalore under 700,LocalLens Hybrid,9,1.0,1.0,1.0
+Top rated salon in Mumbai,Random,3,0.0,0.002,0.021
+Top rated salon in Mumbai,Top-Rated,3,0.0,0.0,0.007
+Top rated salon in Mumbai,TF-IDF Only,3,0.2,0.548,0.333
+Top rated salon in Mumbai,LocalLens Hybrid,3,0.4,0.667,0.333
+Pharmacy in Delhi with card payment,Random,7,0.012,0.014,0.059
+Pharmacy in Delhi with card payment,Top-Rated,7,0.0,0.0,0.012
+Pharmacy in Delhi with card payment,TF-IDF Only,7,1.0,1.0,1.0
+Pharmacy in Delhi with card payment,LocalLens Hybrid,7,1.0,1.0,1.0
+Hospital in Pune with parking,Random,8,0.008,0.006,0.048
+Hospital in Pune with parking,Top-Rated,8,0.0,0.0,0.014
+Hospital in Pune with parking,TF-IDF Only,8,0.8,0.857,1.0
+Hospital in Pune with parking,LocalLens Hybrid,8,0.8,0.903,1.0
+Supermarket in Hyderabad with parking and AC,Random,3,0.0,0.005,0.016
+Supermarket in Hyderabad with parking and AC,Top-Rated,3,0.2,0.416,1.0
+Supermarket in Hyderabad with parking and AC,TF-IDF Only,3,0.2,0.584,0.5
+Supermarket in Hyderabad with parking and AC,LocalLens Hybrid,3,0.4,0.667,0.333
+Electronics shop in Chennai with card payment,Random,8,0.012,0.01,0.044
+Electronics shop in Chennai with card payment,Top-Rated,8,0.0,0.0,0.014
+Electronics shop in Chennai with card payment,TF-IDF Only,8,1.0,1.0,1.0
+Electronics shop in Chennai with card payment,LocalLens Hybrid,8,1.0,1.0,1.0
+Bakery in Kolkata under 300,Random,8,0.008,0.01,0.049
+Bakery in Kolkata under 300,Top-Rated,8,0.0,0.0,0.077
+Bakery in Kolkata under 300,TF-IDF Only,8,1.0,1.0,1.0
+Bakery in Kolkata under 300,LocalLens Hybrid,8,1.0,1.0,1.0
+Best bakery in Jaipur,Random,3,0.016,0.016,0.035
+Best bakery in Jaipur,Top-Rated,3,0.0,0.0,0.006
+Best bakery in Jaipur,TF-IDF Only,3,0.4,0.806,1.0
+Best bakery in Jaipur,LocalLens Hybrid,3,0.6,0.981,1.0
+Spectacle shop in Pune,Random,8,0.012,0.011,0.054
+Spectacle shop in Pune,Top-Rated,8,0.0,0.0,0.006
+Spectacle shop in Pune,TF-IDF Only,8,1.0,1.0,1.0
+Spectacle shop in Pune,LocalLens Hybrid,8,1.0,1.0,1.0
+Optical store in Bangalore with card payment,Random,8,0.016,0.014,0.052
+Optical store in Bangalore with card payment,Top-Rated,8,0.0,0.0,0.083
+Optical store in Bangalore with card payment,TF-IDF Only,8,1.0,1.0,1.0
+Optical store in Bangalore with card payment,LocalLens Hybrid,8,1.0,1.0,1.0
+Sunglasses and eye test in Delhi,Random,8,0.012,0.008,0.037
+Sunglasses and eye test in Delhi,Top-Rated,8,0.0,0.0,0.007
+Sunglasses and eye test in Delhi,TF-IDF Only,8,1.0,1.0,1.0
+Sunglasses and eye test in Delhi,LocalLens Hybrid,8,1.0,1.0,1.0
+Cafe in Mumbai with outdoor seating and wifi,Random,2,0.016,0.029,0.033
+Cafe in Mumbai with outdoor seating and wifi,Top-Rated,2,0.0,0.0,0.002
+Cafe in Mumbai with outdoor seating and wifi,TF-IDF Only,2,0.4,1.0,1.0
+Cafe in Mumbai with outdoor seating and wifi,LocalLens Hybrid,2,0.2,0.797,1.0

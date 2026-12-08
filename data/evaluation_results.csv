@@ -1,0 +1,5 @@
+System,P@5,NDCG@5,MRR
+Random,0.009,0.01,0.041
+Top-Rated,0.01,0.021,0.074
+TF-IDF Only,0.74,0.879,0.867
+LocalLens Hybrid,0.8,0.933,0.933

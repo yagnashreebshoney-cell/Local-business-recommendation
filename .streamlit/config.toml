@@ -1,0 +1,26 @@
+[client]
+showSidebarNavigation = false
+
+[theme]
+base = "dark"
+primaryColor = "#6C63FF"
+backgroundColor = "#0F1117"
+secondaryBackgroundColor = "#1A1D2E"
+textColor = "#E8EAED"
+borderColor = "#2E3350"
+linkColor = "#B4B8FF"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap"
+baseRadius = "12px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.4rem"
+paddingBottom = "2rem"
+
+[theme.sidebar]
+backgroundColor = "#12151F"
+secondaryBackgroundColor = "#1A1D2E"
+primaryColor = "#6C63FF"
+textColor = "#E8EAED"
+borderColor = "#2E3350"
+linkColor = "#B4B8FF"

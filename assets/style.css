@@ -1,0 +1,682 @@
+/* ============================================================
+   LocalLens - Custom Streamlit Styling
+   AI-Powered Local Business Discovery Platform
+   ============================================================
+
+   Color Palette:
+   - Primary:    #6C63FF  (Violet/Purple)
+   - Secondary:  #FF6584  (Coral Pink)
+   - Accent:     #43E97B  (Green)
+   - Dark BG:    #0F1117  (Near Black)
+   - Card BG:    #1A1D2E  (Dark Navy)
+   - Text:       #E8EAED  (Light Gray)
+   - Muted:      #9AA3B2  (Gray)
+
+   Typography: Uses Inter from Google Fonts
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ============================================================
+   GLOBAL RESETS & TYPOGRAPHY
+   ============================================================ */
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    color: #E8EAED !important;
+}
+
+/* Main app background */
+.stApp {
+    background: linear-gradient(135deg, #0F1117 0%, #111827 50%, #0F1117 100%) !important;
+    background-attachment: fixed !important;
+}
+
+/* Hide default streamlit menu and footer in production */
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header { visibility: hidden; }
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #1A1D2E 0%, #12151F 100%) !important;
+    border-right: 1px solid rgba(108, 99, 255, 0.2) !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown h1,
+[data-testid="stSidebar"] .stMarkdown h2,
+[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #6C63FF !important;
+}
+
+/* Sidebar divider */
+[data-testid="stSidebar"] hr {
+    border-color: rgba(108, 99, 255, 0.3) !important;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+
+.stButton > button {
+    background: linear-gradient(135deg, #6C63FF 0%, #8B5CF6 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.5rem 1.5rem !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    letter-spacing: 0.5px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3) !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 25px rgba(108, 99, 255, 0.5) !important;
+    background: linear-gradient(135deg, #7B72FF 0%, #9B6CF6 100%) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0px) !important;
+}
+
+/* Secondary / danger buttons */
+.stButton > button[kind="secondary"] {
+    background: rgba(255, 101, 132, 0.15) !important;
+    color: #FF6584 !important;
+    border: 1px solid rgba(255, 101, 132, 0.4) !important;
+    box-shadow: none !important;
+}
+
+.stButton > button[kind="secondary"]:hover {
+    background: rgba(255, 101, 132, 0.25) !important;
+    box-shadow: 0 4px 15px rgba(255, 101, 132, 0.3) !important;
+}
+
+/* ============================================================
+   INPUT FIELDS
+   ============================================================ */
+
+.stTextInput > div > div > input,
+.stTextArea > div > div > textarea,
+.stSelectbox > div > div,
+.stMultiSelect > div > div {
+    background: rgba(26, 29, 46, 0.8) !important;
+    border: 1px solid rgba(108, 99, 255, 0.3) !important;
+    border-radius: 10px !important;
+    color: #E8EAED !important;
+    transition: border-color 0.3s ease !important;
+}
+
+.stTextInput > div > div > input:focus,
+.stTextArea > div > div > textarea:focus {
+    border-color: #6C63FF !important;
+    box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2) !important;
+}
+
+/* Slider */
+.stSlider > div > div > div > div {
+    background: #6C63FF !important;
+}
+
+/* ============================================================
+   METRICS
+   ============================================================ */
+
+[data-testid="metric-container"] {
+    background: linear-gradient(135deg, rgba(108, 99, 255, 0.1) 0%, rgba(26, 29, 46, 0.9) 100%) !important;
+    border: 1px solid rgba(108, 99, 255, 0.2) !important;
+    border-radius: 15px !important;
+    padding: 1rem !important;
+    transition: all 0.3s ease !important;
+}
+
+[data-testid="metric-container"]:hover {
+    border-color: rgba(108, 99, 255, 0.5) !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 10px 30px rgba(108, 99, 255, 0.2) !important;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricValue"] {
+    color: #6C63FF !important;
+    font-size: 2rem !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricLabel"] {
+    color: #9AA3B2 !important;
+    font-size: 0.85rem !important;
+}
+
+/* ============================================================
+   CONTAINERS / CARDS
+   ============================================================ */
+
+[data-testid="stExpander"] {
+    background: rgba(26, 29, 46, 0.6) !important;
+    border: 1px solid rgba(108, 99, 255, 0.15) !important;
+    border-radius: 12px !important;
+    margin-bottom: 1rem !important;
+}
+
+[data-testid="stExpander"]:hover {
+    border-color: rgba(108, 99, 255, 0.4) !important;
+}
+
+/* ============================================================
+   HEADINGS
+   ============================================================ */
+
+h1, .stMarkdown h1 {
+    background: linear-gradient(135deg, #6C63FF 0%, #FF6584 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-weight: 900 !important;
+    font-size: 2.5rem !important;
+    letter-spacing: -0.5px !important;
+}
+
+h2, .stMarkdown h2 {
+    color: #E8EAED !important;
+    font-weight: 700 !important;
+    border-bottom: 2px solid rgba(108, 99, 255, 0.3) !important;
+    padding-bottom: 0.5rem !important;
+}
+
+h3, .stMarkdown h3 {
+    color: #B4B8FF !important;
+    font-weight: 600 !important;
+}
+
+/* ============================================================
+   TABLES / DATAFRAMES
+   ============================================================ */
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(108, 99, 255, 0.2) !important;
+}
+
+/* ============================================================
+   ALERTS / MESSAGES
+   ============================================================ */
+
+.stSuccess {
+    background: rgba(67, 233, 123, 0.1) !important;
+    border: 1px solid rgba(67, 233, 123, 0.3) !important;
+    border-radius: 10px !important;
+    color: #43E97B !important;
+}
+
+.stError {
+    background: rgba(255, 101, 132, 0.1) !important;
+    border: 1px solid rgba(255, 101, 132, 0.3) !important;
+    border-radius: 10px !important;
+}
+
+.stWarning {
+    background: rgba(255, 193, 7, 0.1) !important;
+    border: 1px solid rgba(255, 193, 7, 0.3) !important;
+    border-radius: 10px !important;
+}
+
+.stInfo {
+    background: rgba(108, 99, 255, 0.1) !important;
+    border: 1px solid rgba(108, 99, 255, 0.3) !important;
+    border-radius: 10px !important;
+}
+
+/* ============================================================
+   TABS
+   ============================================================ */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px !important;
+    background: rgba(26, 29, 46, 0.5) !important;
+    padding: 4px !important;
+    border-radius: 12px !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 10px !important;
+    color: #9AA3B2 !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #6C63FF 0%, #8B5CF6 100%) !important;
+    color: white !important;
+    font-weight: 700 !important;
+}
+
+/* ============================================================
+   PROGRESS BAR
+   ============================================================ */
+
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #6C63FF 0%, #43E97B 100%) !important;
+    border-radius: 10px !important;
+}
+
+/* ============================================================
+   CUSTOM COMPONENT CLASSES
+   (Used via st.markdown with unsafe_allow_html=True)
+   ============================================================ */
+
+/* Business card */
+.business-card {
+    background: linear-gradient(135deg, rgba(26, 29, 46, 0.95) 0%, rgba(20, 23, 40, 0.95) 100%);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.business-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #6C63FF, #FF6584, #43E97B);
+}
+
+.business-card:hover {
+    border-color: rgba(108, 99, 255, 0.5);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(108, 99, 255, 0.2);
+}
+
+.business-card-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #E8EAED;
+    margin: 0 0 0.5rem 0;
+}
+
+.business-card-category {
+    display: inline-block;
+    background: linear-gradient(135deg, rgba(108, 99, 255, 0.2), rgba(139, 92, 246, 0.2));
+    border: 1px solid rgba(108, 99, 255, 0.4);
+    color: #B4B8FF;
+    padding: 0.2rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.business-card-location {
+    color: #9AA3B2;
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+.recommendation-score-bar {
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #6C63FF, #43E97B);
+    margin-top: 0.5rem;
+}
+
+/* Score badge */
+.score-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.score-excellent { background: rgba(67, 233, 123, 0.2); color: #43E97B; border: 1px solid rgba(67, 233, 123, 0.4); }
+.score-good      { background: rgba(108, 99, 255, 0.2); color: #B4B8FF; border: 1px solid rgba(108, 99, 255, 0.4); }
+.score-fair      { background: rgba(255, 193, 7, 0.2);  color: #FFC107; border: 1px solid rgba(255, 193, 7, 0.4); }
+.score-low       { background: rgba(255, 101, 132, 0.2); color: #FF6584; border: 1px solid rgba(255, 101, 132, 0.4); }
+
+/* Facility badge */
+.facility-badge {
+    display: inline-block;
+    background: rgba(67, 233, 123, 0.1);
+    border: 1px solid rgba(67, 233, 123, 0.3);
+    color: #43E97B;
+    padding: 0.15rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    margin: 0.1rem;
+}
+
+/* Hero banner */
+.hero-banner {
+    background: linear-gradient(135deg, rgba(108, 99, 255, 0.15) 0%, rgba(255, 101, 132, 0.1) 100%);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: 20px;
+    padding: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-banner::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(108,99,255,0.1) 0%, transparent 70%);
+    border-radius: 50%;
+}
+
+.hero-kicker {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+    color: #B4B8FF;
+    margin-bottom: 0.7rem;
+}
+
+.hero-title {
+    font-size: 2.35rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #E8EAED 0%, #B4B8FF 55%, #FF6584 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.7rem;
+    line-height: 1.15;
+}
+
+.hero-subtitle {
+    font-size: 1.02rem;
+    color: #C5CAD3;
+    max-width: 740px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Stat card */
+.stat-card {
+    background: linear-gradient(135deg, rgba(26,29,46,0.9), rgba(15,17,23,0.9));
+    border: 1px solid rgba(108, 99, 255, 0.15);
+    border-radius: 16px;
+    padding: 1.2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    border-color: rgba(108, 99, 255, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(108, 99, 255, 0.15);
+}
+
+.stat-number {
+    font-size: 2.2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #6C63FF, #43E97B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.stat-label {
+    color: #9AA3B2;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 0.2rem;
+}
+
+/* Explanation card */
+.explanation-card {
+    background: rgba(108, 99, 255, 0.05);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-top: 0.8rem;
+}
+
+/* Positive / negative chips */
+.positive-chip {
+    background: rgba(67, 233, 123, 0.08);
+    border-left: 3px solid #43E97B;
+    padding: 0.3rem 0.8rem;
+    margin: 0.2rem 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.85rem;
+    color: #E8EAED;
+}
+
+.concern-chip {
+    background: rgba(255, 101, 132, 0.08);
+    border-left: 3px solid #FF6584;
+    padding: 0.3rem 0.8rem;
+    margin: 0.2rem 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.85rem;
+    color: #E8EAED;
+}
+
+/* Admin table */
+.admin-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.admin-table th {
+    background: rgba(108, 99, 255, 0.2);
+    color: #B4B8FF;
+    padding: 0.75rem 1rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.admin-table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    color: #E8EAED;
+    font-size: 0.9rem;
+}
+
+.admin-table tr:hover td {
+    background: rgba(108, 99, 255, 0.05);
+}
+
+/* Divider with text */
+.divider-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #9AA3B2;
+    margin: 1.5rem 0;
+}
+
+.divider-text::before,
+.divider-text::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid rgba(108, 99, 255, 0.2);
+}
+
+.divider-text span {
+    padding: 0 1rem;
+    font-size: 0.85rem;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0F1117; }
+::-webkit-scrollbar-thumb { background: rgba(108,99,255,0.5); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6C63FF; }
+
+
+/* ============================================================
+   UPGRADE v2: animations, score ring, factor bars, chips
+   ============================================================ */
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes floatGlow {
+    0%, 100% { box-shadow: 0 0 0 rgba(108,99,255,0); }
+    50%      { box-shadow: 0 0 28px rgba(108,99,255,0.25); }
+}
+
+.business-card { animation: fadeUp 0.45s ease both; }
+.stat-card     { animation: fadeUp 0.5s ease both; }
+.hero-banner   { animation: floatGlow 5s ease-in-out infinite; }
+
+/* Circular match-score ring (set --p to a 0-100 value) */
+.score-ring {
+    --p: 0;
+    --c: #43E97B;
+    width: 86px; height: 86px;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    display: flex; align-items: center; justify-content: center;
+    background:
+        radial-gradient(closest-side, #1A1D2E 74%, transparent 76% 100%),
+        conic-gradient(var(--c) calc(var(--p) * 1%), rgba(255,255,255,0.08) 0);
+    box-shadow: 0 0 22px rgba(108,99,255,0.18);
+}
+.score-ring span { font-weight: 800; font-size: 1.15rem; color: #E8EAED; }
+.score-ring-label {
+    text-align: center; font-size: 0.72rem; color: #9AA3B2;
+    text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 10px;
+}
+
+/* Lightweight factor bars (replace heavy per-result Plotly charts) */
+.factor-row { display: flex; align-items: center; gap: 10px; margin: 5px 0; }
+.factor-label { width: 125px; font-size: 0.78rem; color: #9AA3B2; flex-shrink: 0; }
+.factor-track {
+    flex: 1; height: 9px; background: rgba(255,255,255,0.07);
+    border-radius: 6px; overflow: hidden;
+}
+.factor-fill { height: 100%; border-radius: 6px; transition: width 0.6s ease; }
+.factor-val { width: 42px; text-align: right; font-size: 0.78rem; font-weight: 700; color: #E8EAED; }
+
+/* Rank badge */
+.rank-badge {
+    background: linear-gradient(135deg, #6C63FF, #8B5CF6);
+    color: #fff; font-weight: 800; padding: 4px 11px;
+    border-radius: 9px; font-size: 0.9rem;
+}
+.rank-badge.top { background: linear-gradient(135deg, #FFB347, #FF6584); }
+
+/* Info pills */
+.pill {
+    display: inline-block; padding: 0.2rem 0.7rem; margin: 0.15rem 0.2rem 0.15rem 0;
+    border-radius: 14px; font-size: 0.78rem; font-weight: 600;
+    background: rgba(108,99,255,0.12); border: 1px solid rgba(108,99,255,0.3); color: #B4B8FF;
+}
+.pill.green { background: rgba(67,233,123,0.1); border-color: rgba(67,233,123,0.3); color: #43E97B; }
+.pill.pink  { background: rgba(255,101,132,0.1); border-color: rgba(255,101,132,0.3); color: #FF6584; }
+
+/* Section caption under headings */
+.section-caption { color: #9AA3B2; font-size: 0.9rem; margin-top: -8px; margin-bottom: 14px; }
+
+/* Smoother buttons for example-query chips */
+.stButton > button { min-height: 2.4rem; }
+
+/* ============================================================
+   UPGRADE v3: Login-first Hero, Best Winner Spotlight & Pills
+   ============================================================ */
+.auth-brand-panel {
+    background: linear-gradient(145deg, rgba(108, 99, 255, 0.18) 0%, rgba(26, 29, 46, 0.92) 55%, rgba(67, 233, 123, 0.12) 100%);
+    border: 1px solid rgba(108, 99, 255, 0.35);
+    border-radius: 22px;
+    padding: 2.2rem 2rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-brand-badge {
+    display: inline-block;
+    background: rgba(67, 233, 123, 0.15);
+    border: 1px solid rgba(67, 233, 123, 0.4);
+    color: #43E97B;
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.auth-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: rgba(15, 17, 23, 0.55);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+    border-radius: 14px;
+    padding: 0.85rem 1rem;
+    margin-top: 0.75rem;
+}
+
+.auth-card-header {
+    background: linear-gradient(135deg, rgba(26, 29, 46, 0.95), rgba(20, 23, 40, 0.95));
+    border: 1px solid rgba(108, 99, 255, 0.3);
+    border-radius: 18px;
+    padding: 1.4rem 1.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.best-winner-card {
+    background: linear-gradient(135deg, rgba(67, 233, 123, 0.14) 0%, rgba(26, 29, 46, 0.96) 45%, rgba(108, 99, 255, 0.16) 100%);
+    border: 1.5px solid rgba(67, 233, 123, 0.5);
+    border-radius: 20px;
+    padding: 1.5rem 1.75rem;
+    margin: 1rem 0 1.5rem 0;
+    box-shadow: 0 16px 40px rgba(67, 233, 123, 0.12);
+    animation: fadeUp 0.45s ease both;
+}
+
+.metric-pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0.6rem 0;
+}
+
+.metric-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #E8EAED;
+}
+
+.metric-pill.dist   { background: rgba(20, 184, 166, 0.14); border-color: rgba(20, 184, 166, 0.4); color: #5EEAD4; }
+.metric-pill.rating { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); color: #FCD34D; }
+.metric-pill.review { background: rgba(139, 92, 246, 0.16); border-color: rgba(139, 92, 246, 0.45); color: #C4B5FD; }
+.metric-pill.price  { background: rgba(67, 233, 123, 0.12); border-color: rgba(67, 233, 123, 0.35); color: #6EE7B7; }

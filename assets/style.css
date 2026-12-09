@@ -680,3 +680,10 @@ h3, .stMarkdown h3 {
 .metric-pill.rating { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.4); color: #FCD34D; }
 .metric-pill.review { background: rgba(139, 92, 246, 0.16); border-color: rgba(139, 92, 246, 0.45); color: #C4B5FD; }
 .metric-pill.price  { background: rgba(67, 233, 123, 0.12); border-color: rgba(67, 233, 123, 0.35); color: #6EE7B7; }
+/* Always keep the sidebar open/close button visible */
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="collapsedControl"],
+[data-testid="stExpandSidebarButton"],
+[data-testid="stSidebarCollapseButton"] {
+    visibility: visible !important;
+}
